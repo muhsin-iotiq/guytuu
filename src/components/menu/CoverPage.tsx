@@ -15,6 +15,29 @@ export function CoverPage({ animate }: CoverPageProps) {
       <div className="cover-page__wash" aria-hidden />
       <div className="cover-page__frame" aria-hidden />
 
+      <motion.a
+        href="/sadakat/kasa"
+        target="_blank"
+        rel="noopener"
+        className="cover-page__kasa"
+        // The book turns the page on any press; keep presses on the link.
+        onPointerDown={(event) => event.stopPropagation()}
+        onPointerUp={(event) => event.stopPropagation()}
+        initial={animate ? { opacity: 0, y: -8 } : false}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 1.9, duration: 0.5, ease: EASE }}
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden>
+          <g stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2" />
+            <rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2" />
+            <rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2" />
+            <path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM14 18.5v2M18.5 14h2" />
+          </g>
+        </svg>
+        Kasa · Damga QR
+      </motion.a>
+
       <div className="cover-page__content">
         <motion.img
           src={LOGO_MARK}

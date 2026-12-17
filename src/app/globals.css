@@ -259,6 +259,37 @@ body {
   font-size: clamp(1.6rem, 5vw, 2.6rem);
 }
 
+.cover-page__kasa {
+  position: absolute;
+  top: max(30px, calc(env(safe-area-inset-top) + 12px));
+  left: 28px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgb(196 161 90 / 0.55);
+  background: rgb(247 241 230 / 0.78);
+  box-shadow: 0 8px 20px -10px rgb(74 28 36 / 0.35);
+  color: var(--burgundy);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cover-page__kasa:active {
+  transform: scale(0.97);
+}
+
+.cover-page__kasa:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
 .cover-page__hint {
   position: absolute;
   left: 0;

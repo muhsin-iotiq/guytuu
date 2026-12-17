@@ -6,6 +6,8 @@ export type MenuPage = {
   paper?: string;
   cream?: string;
   band?: string;
+  edgeLeft?: string;
+  edgeRight?: string;
 };
 
 export const MENU_PAGES: MenuPage[] = [
@@ -20,6 +22,8 @@ export const MENU_PAGES: MenuPage[] = [
     title: "Guytu Çeşitleri",
     kind: "poster",
     src: "/assets/menu-guytu.jpg",
+    edgeLeft: "/assets/paper/guytu-l.jpg",
+    edgeRight: "/assets/paper/guytu-r.jpg",
     paper: "/assets/paper/guytu-paper.jpg",
     cream: "#e6be9b",
     band: "#51010b",
@@ -29,6 +33,8 @@ export const MENU_PAGES: MenuPage[] = [
     title: "Pilav Üstü Döner",
     kind: "poster",
     src: "/assets/menu-pilav-ustu-doner.jpg",
+    edgeLeft: "/assets/paper/pilav-l.jpg",
+    edgeRight: "/assets/paper/pilav-r.jpg",
     paper: "/assets/paper/pilav-paper.jpg",
     cream: "#fadec6",
     band: "#55020f",
@@ -38,6 +44,8 @@ export const MENU_PAGES: MenuPage[] = [
     title: "Mercimek Çorbası",
     kind: "poster",
     src: "/assets/menu-mercimek-corbasi.jpg",
+    edgeLeft: "/assets/paper/mercimek-l.jpg",
+    edgeRight: "/assets/paper/mercimek-r.jpg",
     paper: "/assets/paper/mercimek-paper.jpg",
     cream: "#f4d3b2",
     band: "#51020c",
@@ -47,6 +55,8 @@ export const MENU_PAGES: MenuPage[] = [
     title: "İçecekler",
     kind: "poster",
     src: "/assets/menu-icecek.jpg",
+    edgeLeft: "/assets/paper/icecek-l.jpg",
+    edgeRight: "/assets/paper/icecek-r.jpg",
     paper: "/assets/paper/icecek-paper.jpg",
     cream: "#f4d5b6",
     band: "#57020f",
@@ -56,6 +66,8 @@ export const MENU_PAGES: MenuPage[] = [
     title: "Guytu Kayık · Yakında",
     kind: "poster",
     src: "/assets/menu-guytu-kayik-yakinda.jpg",
+    edgeLeft: "/assets/paper/kayik-l.jpg",
+    edgeRight: "/assets/paper/kayik-r.jpg",
     paper: "/assets/paper/kayik-paper.jpg",
     cream: "#f6d5b6",
     band: "#4e010e",

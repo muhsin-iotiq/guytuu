@@ -22,6 +22,8 @@ export function MenuPageView({ page, playIntro }: MenuPageViewProps) {
       src={page.src ?? ""}
       title={page.title}
       band={page.band ?? "#51020c"}
+      edgeLeft={page.edgeLeft}
+      edgeRight={page.edgeRight}
     />
   );
 }

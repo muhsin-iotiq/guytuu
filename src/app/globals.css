@@ -63,33 +63,6 @@ body {
   pointer-events: none;
 }
 
-.flip-hit {
-  position: fixed;
-  top: 0;
-  z-index: 20;
-  width: min(28vw, 120px);
-  height: auto;
-  bottom: 5.75rem;
-  border: none;
-  padding: 0;
-  margin: 0;
-  background: transparent;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.flip-hit--prev {
-  left: 0;
-}
-
-.flip-hit--next {
-  right: 0;
-}
-
-.flip-hit:disabled {
-  pointer-events: none;
-}
-
 .flip-book.stf__parent {
   width: 100% !important;
   height: 100% !important;
@@ -160,19 +133,31 @@ body {
 
 @media (min-aspect-ratio: 576/1024) {
   .poster-page {
-    background-color: transparent;
-    background-image:
-      var(--poster-image),
-      linear-gradient(
-        180deg,
-        #e7c4a6 0%,
-        #e4c09a 86%,
-        var(--poster-band) 86%,
-        var(--poster-band) 100%
-      );
-    background-size: contain, 100% 100%;
-    background-position: center, center;
+    /* Wider than the 9:16 poster (tablets, landscape, desktop): the poster
+       fills the full height, so its averaged edge columns are stretched out
+       to both sides and every row continues seamlessly into the margin. */
+    background-color: var(--poster-band);
+    background-image: var(--poster-left), var(--poster-right);
+    background-size: 51% 100%, 51% 100%;
+    background-position: left center, right center;
     background-repeat: no-repeat, no-repeat;
+  }
+
+  /* Soft lift under the poster, which here spans the full page height. */
+  .poster-page::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    z-index: 1;
+    aspect-ratio: 576 / 1024;
+    transform: translateX(-50%);
+    pointer-events: none;
+    box-shadow:
+      0 0 0 1px rgb(120 60 30 / 0.06),
+      0 0 28px rgb(90 40 20 / 0.22),
+      0 0 70px rgb(90 40 20 / 0.12);
   }
 
   .poster-page__photo {

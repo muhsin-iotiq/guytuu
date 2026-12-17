@@ -117,7 +117,7 @@ export function KasaScreen() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={LOGO_MARK} alt="Guytu Döner" className="loyalty__logo" />
         <span className="loyalty__rule" aria-hidden />
-        <h1 className="loyalty__title">Kasa · Damga QR</h1>
+        <h1 className="loyalty__title">Sadakat Sistemi · Damga QR</h1>
       </header>
 
       {status === "loading" ? <span className="dlg__spinner" aria-label="Yükleniyor" /> : null}

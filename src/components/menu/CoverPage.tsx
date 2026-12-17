@@ -35,7 +35,7 @@ export function CoverPage({ animate }: CoverPageProps) {
             <path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM14 18.5v2M18.5 14h2" />
           </g>
         </svg>
-        Kasa · Damga QR
+        Sadakat Sistemi · Damga QR
       </motion.a>
 
       <div className="cover-page__content">
